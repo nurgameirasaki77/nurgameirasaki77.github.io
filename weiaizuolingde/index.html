@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为爱做零的文_零号生存手册_亲密关系里的零号选择</title>
+<meta name="description" content="为爱做零的文：面向零号人群的亲密关系手册，涵盖心理建设、健康安全、伴侣沟通、生活故事与实用清单。">
+<meta name="keywords" content="为爱做零的文,零号,亲密关系,健康安全,伴侣沟通">
+<meta name="author" content="为爱做零的文">
+<meta property="og:title" content="为爱做零的文_零号生存手册">
+<meta property="og:description" content="零号人群的亲密关系手册：心理建设、健康安全、伴侣沟通与真实生活故事。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e2597a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="dns-prefetch" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "为爱做零的文",
+  "description": "面向零号人群的亲密关系手册，覆盖心理建设、健康安全、伴侣沟通与生活故事。",
+  "inLanguage": "zh-CN",
+  "inDate": "2026-12-03"
+}
+</script>
+<style>
+  :root{
+    --rose:#e2597a;
+    --rose-deep:#b83a5c;
+    --plum:#3b2a44;
+    --plum-soft:#5c4768;
+    --sand:#f6f1f5;
+    --cloud:#ffffff;
+    --ink:#241c2b;
+    --ink-soft:#4d4356;
+    --line:rgba(59,42,68,.14);
+    --ok:#2f8f6b;
+    --shadow:0 14px 40px -18px rgba(59,42,68,.45);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--sand);
+    line-height:1.78;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+  p{margin:0 0 1em}
+  .wrap{width:min(1140px,92vw);margin:0 auto}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--plum);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 12px 0;
+  }
+  .skip:focus{left:0}
+
+  /* ---------- 顶部 ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    display:flex;align-items:center;gap:1rem;
+    padding:.75rem 0;
+  }
+  .logo{
+    font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+    color:var(--rose-deep);
+    display:flex;align-items:center;gap:.5rem;
+    white-space:nowrap;
+  }
+  .logo-dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--rose),var(--plum-soft));
+    box-shadow:0 0 0 4px rgba(226,89,122,.16);
+  }
+  .nav{margin-left:auto;display:flex;gap:.15rem;flex-wrap:wrap}
+  .nav a{
+    padding:.45rem .7rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);
+    transition:background .25s,color .25s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:rgba(226,89,122,.12);color:var(--rose-deep);outline:none}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--plum);color:#fff;border:0;
+    border-radius:12px;padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--rose)}
+
+  /* ---------- 主视觉 ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(226,89,122,.22),transparent 70%),
+      linear-gradient(150deg,#ffffff 0%,#f2e8f0 55%,#e9dfee 100%);
+    padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--rose-deep);font-weight:700;
+    background:rgba(226,89,122,.12);
+    padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{
+    font-size:clamp(1.85rem,4.4vw,3rem);
+    letter-spacing:-.01em;
+    color:var(--plum);
+  }
+  .hero h1 em{font-style:normal;color:var(--rose-deep)}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:52ch}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.75rem 1.35rem;border-radius:12px;font-weight:650;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-primary:focus-visible{outline:3px solid var(--plum)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--plum)}
+  .btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .hero-figure{
+    border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.6);
+    background:#fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+  .hero-stats div{min-width:96px}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--rose-deep);line-height:1.2}
+  .hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* ---------- 通用区块 ---------- */
+  section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+  .section-head{max-width:64ch;margin-bottom:2rem}
+  .section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--plum)}
+  .section-head p{color:var(--ink-soft)}
+  .tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.4rem .9rem;font-size:.86rem;color:var(--plum-soft);cursor:pointer;
+    transition:all .22s;
+  }
+  .chip:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .chip[aria-pressed="true"]{background:var(--plum);color:#fff;border-color:var(--plum)}
+  .chip:focus-visible{outline:3px solid var(--rose)}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .card{
+    background:var(--cloud);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(226,89,122,.5)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:1.06rem;color:var(--plum);margin:0}
+  .card-body p{font-size:.93rem;color:var(--ink-soft);margin:0}
+  .badge{
+    align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--rose-deep);
+    background:rgba(226,89,122,.13);padding:.22rem .6rem;border-radius:8px;
+  }
+  .card-foot{
+    display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.9rem;
+    border-top:1px dashed var(--line);flex-wrap:wrap;
+  }
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.32rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.34rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .like-btn.on{background:rgba(226,89,122,.14);border-color:var(--rose);color:var(--rose-deep)}
+  .fav-btn.on{background:var(--plum);border-color:var(--plum);color:#fff}
+  .like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--rose)}
+
+  /* ---------- 双栏文字区 ---------- */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:start}
+  .prose p{color:var(--ink-soft)}
+  .prose h3{color:var(--plum);font-size:1.14rem;margin-top:1.5rem}
+  blockquote{
+    margin:1.2rem 0;padding:1rem 1.2rem;border-left:4px solid var(--rose);
+    background:#fff;border-radius:0 14px 14px 0;color:var(--plum);font-size:.97rem;
+  }
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;box-shadow:0 8px 26px -20px rgba(59,42,68,.6);
+  }
+  .panel h3{color:var(--plum);font-size:1.05rem;margin-bottom:.8rem}
+  .check-list{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+  .check-list li{
+    display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-soft);
+    padding-bottom:.75rem;border-bottom:1px dashed var(--line);
+  }
+  .check-list li:last-child{border-bottom:0;padding-bottom:0}
+  .check-list .num{
+    flex:0 0 26px;height:26px;border-radius:8px;display:grid;place-items:center;
+    background:rgba(226,89,122,.14);color:var(--rose-deep);font-weight:700;font-size:.82rem;
+  }
+
+  /* ---------- 故事区 ---------- */
+  .stories{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .story{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;
+    transition:box-shadow .28s,transform .28s;
+  }
+  .story:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .story h3{font-size:1.05rem;color:var(--plum);margin:0}
+  .story .meta{font-size:.8rem;color:var(--rose-deep);font-weight:650;letter-spacing:.04em}
+  .story p{font-size:.94rem;color:var(--ink-soft);margin:0}
+  .story-more{display:none;font-size:.92rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem;margin-top:.2rem}
+  .story.open .story-more{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+  .link-btn{
+    align-self:flex-start;background:none;border:0;padding:0;cursor:pointer;
+    color:var(--rose-deep);font-weight:700;font-size:.9rem;
+  }
+  .link-btn:focus-visible{outline:2px solid var(--plum);border-radius:6px}
+
+  /* ---------- 常见问题 ---------- */
+  .faq{display:grid;gap:.8rem;max-width:900px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:650;color:var(--plum);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:focus-visible{outline:3px solid var(--rose);outline-offset:-3px}
+  .faq-q .ico{transition:transform .3s;color:var(--rose-deep);font-size:1.2rem;line-height:1}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 1.2rem;color:var(--ink-soft);font-size:.95rem;
+  }
+  .faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+  /* ---------- 搜索条 ---------- */
+  .search-bar{
+    display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.7rem .8rem;margin-bottom:1.4rem;
+  }
+  .search-bar input{
+    flex:1 1 220px;min-width:0;padding:.6rem .8rem;border-radius:10px;
+    border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fdfbfd;
+  }
+  .search-bar input:focus{outline:2px solid var(--rose);border-color:var(--rose)}
+  .search-tip{font-size:.85rem;color:var(--ink-soft)}
+  .empty{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft)}
+
+  /* ---------- 订阅 / CTA ---------- */
+  .cta{
+    background:linear-gradient(140deg,var(--plum) 0%,#4b3357 55%,var(--rose-deep) 130%);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+  .cta p{color:rgba(255,255,255,.82);margin-bottom:0}
+  .cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+  .cta input{
+    flex:1 1 180px;padding:.75rem .9rem;border-radius:12px;border:0;font-size:.95rem;
+  }
+  .cta input:focus{outline:3px solid rgba(255,255,255,.7)}
+  .cta .btn-primary{background:#fff;color:var(--plum)}
+  .cta-feedback{font-size:.86rem;color:#ffe3ea;margin-top:.6rem;min-height:1.2em}
+
+  /* ---------- 页脚 ---------- */
+  footer{background:#241c2b;color:rgba(255,255,255,.78);padding:2.6rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer a{color:rgba(255,255,255,.78);font-size:.92rem;display:block;padding:.16rem 0;transition:color .2s}
+  footer a:hover{color:#fff}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+
+  /* ---------- 悬浮元素 ---------- */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--plum);color:#fff;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+  .to-top:focus-visible{outline:3px solid var(--rose)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--plum);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .3s,transform .3s;z-index:70;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;padding:.6rem clamp(.8rem,4vw,1.4rem) 1rem;
+      display:none;box-shadow:var(--shadow);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.7rem .6rem}
+    .cards{grid-template-columns:1fr}
+    .stories{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#hero" class="logo" aria-label="为爱做零的文 首页">
+      <span class="logo-dot" aria-hidden="true"></span>为爱做零的文
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#manual">零号手册</a>
+      <a href="#health">健康安全</a>
+      <a href="#stories">真实故事</a>
+      <a href="#library">读物清单</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">为爱做零的文 · 零号生存手册</span>
+        <h1>为爱做零的文，写给<em>选择零号</em>的人</h1>
+        <p class="lead">“为爱做零的文”是一份长期更新的亲密关系手册。我们讨论零号角色在关系里的心理位置、身体边界、健康安全与自我认同，也收录愿意开口的真实故事。不评判、不说教，只把实用和体面的内容摆在你面前。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#manual">阅读零号手册</a>
+          <a class="btn btn-ghost" href="#stories">看看真实故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>62</strong><span>篇深度长文</span></div>
+          <div><strong>9</strong><span>个核心议题</span></div>
+          <div><strong>2026</strong><span>持续更新中</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="两位伙伴在窗边安静交谈，为爱做零的文读者分享亲密关系中的零号体验" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="manual">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>零号手册：把“为爱做零”拆成可以练习的日常</h2>
+        <p>做零并不只是角色标签，它同时牵扯到情绪劳动、身体感受、沟通方式与安全感。下面四篇是手册里被反复翻阅的基础内容，点击标签可筛选，也可以使用搜索框快速定位。</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="搜索手册条目，例如：边界、沟通、安全词、恢复" aria-label="搜索手册条目">
+        <span class="search-tip" id="searchTip">共 4 条</span>
+      </div>
+      <div class="tag-row" id="tagRow" role="group" aria-label="手册标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="心理" aria-pressed="false">心理</button>
+        <button class="chip" data-tag="沟通" aria-pressed="false">沟通</button>
+        <button class="chip" data-tag="安全" aria-pressed="false">安全</button>
+        <button class="chip" data-tag="生活" aria-pressed="false">生活</button>
+      </div>
+
+      <div class="cards" id="cardGrid" style="margin-top:1.4rem">
+        <article class="card" data-tag="心理" data-keywords="心理 认同 情绪 零号 位置">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="一位零号读者在镜子前整理情绪，对应为爱做零的文心理认同主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">心理</span>
+            <h3>把“做零”与“自我价值”拆开来看</h3>
+            <p>很多零号在关系初期会把角色等同于价值，一旦对方态度变化就自我怀疑。手册建议把三件事分开记账：我主动选择的部分、我希望被满足的部分、我不愿意承担的部分。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">128</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="沟通" data-keywords="沟通 边界 表达 需求 伴侣">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="伴侣在餐桌前沟通边界，呈现为爱做零的文中的对话方法" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">沟通</span>
+            <h3>边界谈判：把“不舒服”说成具体句子</h3>
+            <p>“我不太想”太模糊，对方很难接住。把它换成“这个动作我可以，但需要先告诉我”“到这里我需要停三十秒”，边界就从情绪变成了可执行的约定。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">96</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="安全" data-keywords="安全 安全词 应急 保护 健康">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=70" alt="安全用品与清单摆放在桌面上，为爱做零的文健康安全版块的配图" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">安全</span>
+            <h3>安全词之外的三个应急约定</h3>
+            <p>除了安全词，还需要约定暂停手势、失联时的报平安方式和事后检查流程。为爱做零的文提醒：越是熟悉的关系，越要把这些约定说在情绪平稳的时候。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">142</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-keywords="恢复 生活 节奏 作息 照顾">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="清晨窗边梳理日常节奏的场景，对应为爱做零的文生活恢复主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">生活</span>
+            <h3>事后照顾：不浪漫但很关键的半小时</h3>
+            <p>喝水、清理、轻声复盘，把“刚刚哪里感觉好、哪里需要调整”讲清楚。零号在这一段时间里更容易情绪下沉，稳定而具体的照顾比甜言蜜语更有用。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">87</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配到相关条目，换一个关键词试试，例如“边界”或“安全”。</p>
+    </div>
+  </section>
+
+  <section id="health" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>健康安全：零号人群最容易忽略的四件事</h2>
+        <p>为爱做零的文在整理读者来信时发现，最常被跳过的问题不是“会不会”，而是“怎么查、怎么问、去哪问”。健康安全不是扫兴的话题，它恰恰是让关系能长久运转的地基。</p>
+        <h3>一、把检测当成常规而不是审判</h3>
+        <p>定期检测是双方共同的日常安排。约定好一起查、互相看结果，比任何口头保证都更省事。若其中一方临时有顾虑，也不是不信任，而是安全机制在起作用。手册里附带的检查清单可以直接照着勾选。</p>
+        <h3>二、防护用品的选择要与身体感受一起谈</h3>
+        <p>材质、润滑剂类型、过敏史、舒适度，都值得在正式开始前聊明确。为爱做零的文不建议把“上个月用过没问题”当作本期结论，身体状态会变，换季、疲劳、压力大时都可能不同。</p>
+        <h3>三、疼痛不是“必须忍”的部分</h3>
+        <p>如果反复出现疼痛，优先暂停和调整，而不是硬撑。许多人把忍耐误当成配合，结果把一次体验变成长期排斥。把疼痛作为需要处理的信号，而不是需要克服的门槛，是零号最重要的自我保护意识之一。</p>
+        <h3>四、情绪波动要提前打招呼</h3>
+        <p>事后情绪下沉、莫名的空虚感、需要独处一段时间——这些都常见。提前告诉伴侣“我可能需要安静一会儿”，比结束后突然消失更容易被理解。</p>
+        <blockquote>“为爱做零的文”一直强调：安全不是给激情加阻尼，它是让激情可以放心展开的环境条件。</blockquote>
+      </div>
+      <aside class="panel">
+        <h3>零号安全清单</h3>
+        <ul class="check-list">
+          <li><span class="num">1</span><span>约定安全词与暂停手势，并在情绪平稳时复述一遍。</span></li>
+          <li><span class="num">2</span><span>确认防护用品、润滑剂类型与过敏史。</span></li>
+          <li><span class="num">3</span><span>当天身体与情绪状态是否适合，主动说出来。</span></li>
+          <li><span class="num">4</span><span>明确事后的清洁、补水与休息安排。</span></li>
+          <li><span class="num">5</span><span>约定失联时的报平安方式与时间点。</span></li>
+          <li><span class="num">6</span><span>定期检测，共同查看结果并保留记录。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>真实故事：为爱做零的文读者来信</h2>
+        <p>以下故事由读者投稿整理，人物均为化名，细节做了必要处理。点击“展开全文”阅读完整讲述，涉及个人隐私的部分我们做了保留。</p>
+      </div>
+      <div class="stories" id="storyList">
+        <article class="story">
+          <span class="meta">故事 01 · 关系初期</span>
+          <h3>第一次说“我需要停一下”，对方却先道歉了</h3>
+          <p>我以为提出暂停会让气氛掉到谷底，结果他只是把水递给我，说“那我们先坐着”。那一刻我才发现，原来停下来不需要被惩罚。</p>
+          <button class="link-btn" data-story>展开全文</button>
+          <div class="story-more">
+            <p>后来我们把这套流程固定下来：谁先说停，另一方只回应“好，我们坐下来”。不追问原因，不表达失望，也不急着恢复。等呼吸平稳了，再聊刚刚哪里不顺手。三个月里这套流程用了七八次，关系反而比从前更稳定。为爱做零的文在整理这段来信时，把它列为“零号边界实践”的范例之一。</p>
+          </div>
+        </article>
+
+        <article class="story">
+          <span class="meta">故事 02 · 自我认同</span>
+          <h3>我不再解释“为什么我是零号”</h3>
+          <p>被问过太多次，好像必须给出一个理由才算成立。后来我发现，解释的成本很高，收益很低，还会把选择权交到别人手里。</p>
+          <button class="link-btn" data-story>展开全文</button>
+          <div class="story-more">
+            <p>现在我只说一句：“这是我选的，我也在认真对待。”如果我愿意谈，就多聊两句；如果不愿意，就不聊。把回答的主动权拿回来之后，那种被审视的感觉少了很多。为爱做零的文想说的是：零号身份不需要投票通过，它只需要被本人确认。</p>
+          </div>
+        </article>
+
+        <article class="story">
+          <span class="meta">故事 03 · 伴侣沟通</span>
+          <h3>我们做了一张“可以/暂缓/不可以”清单</h3>
+          <p>清单贴在冰箱上，每次有变化就重新勾。开始时有点尴尬，勾到第三次，反而变成了一种很日常的对话方式。</p>
+          <button class="link-btn" data-story>展开全文</button>
+          <div class="story-more">
+            <p>这张清单最大的好处是，它让“今天不想”显得正常——因为不是针对人的拒绝，而是清单里这一项暂时改成了暂缓。情绪压力小了很多。为爱做零的文建议每对伴侣都试一次纸质版，动笔比口头承诺更容易坚持。</p>
+          </div>
+        </article>
+
+        <article class="story">
+          <span class="meta">故事 04 · 事后照顾</span>
+          <h3>那段半小时，比任何甜话都管用</h3>
+          <p>结束之后我常常情绪往下走，不想说话，又怕对方以为我后悔。后来他学会了递水、关灯、放很轻的音乐，等我自己开口。</p>
+          <button class="link-btn" data-story>展开全文</button>
+          <div class="story-more">
+            <p>这件事没有技巧，只有重复。重复久了，身体会记住“结束后是安全的”。为爱做零的文的读者反馈里，这类朴素安排的效果远高于仪式感很强的准备。安全感往往铺在细节上，而不是宣言里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读物清单：为爱做零的文的延伸阅读</h2>
+        <p>这一栏按主题整理常被推荐的读物方向与讨论议题，方便新读者按需查找。每本书后面附一句我们自己的点评，供参考而不替代个人判断。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=700&q=70" alt="书桌上的打开的书本与笔记，对应为爱做零的文的读物清单栏目" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">亲密关系</span>
+            <h3>《边界与同意》：把话说在情绪之前</h3>
+            <p>适合关系刚开始的人。重点在于如何把抽象感受翻译成可执行句子，零号读者常反馈“第一次知道可以这样谈”。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">61</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519682577862-22b62b24e493?auto=format&fit=crop&w=700&q=70" alt="双手翻阅心理学书籍的特写，为爱做零的文心理向读物推荐配图" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">心理成长</span>
+            <h3>《角色不等于价值》：自我认同的练习册</h3>
+            <p>讨论把身份标签与自我评价分开的具体办法，适合在关系里反复自我怀疑的零号读者逐章做练习。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">74</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=700&q=70" alt="整洁桌面上的健康手册与药盒，为爱做零的文健康安全读物配图" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="badge">健康安全</span>
+            <h3>《日常防护手册》：从检测到应急的完整流程</h3>
+            <p>把检测周期、防护用品挑选、过敏记录和应急联络整理成一页流程图，适合打印出来贴在显眼位置。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">赞 <span class="num">52</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>以下问题来自为爱做零的文的读者社群里高频出现的提问，若你的问题不在其中，欢迎通过下方入口告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>零号身份一定要在关系开始前说明吗？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>时间没有标准答案，但越晚说明，沉没成本越高，双方越难理性沟通。比较稳妥的做法是在关系进入身体层面之前说明，同时把你希望被理解的重点一起讲清楚，而不是只丢一个标签出去。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>提出暂停会不会让对方觉得扫兴？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会让人不舒服的那一刻，往往是沟通方式而不是暂停本身。提前约定好安全词和暂停手势，把暂停变成流程的一部分，而不是临时表演情绪，接受度会高很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>事后情绪低落是不是说明我不适合？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。情绪下沉与身体疲劳、注意力转移、激素变化都有关系。可先做几件具体的事：补水、休息、轻声复盘、确认关系里的安全感。如果长期持续并影响日常，建议寻求专业支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何判断自己是被迫而不是自愿？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>留意三类信号：表达不同意见时对方是否愿意调整、你拒绝后是否承担隐形惩罚、结束后你是否更疲惫而非更松弛。若多处指向后者，优先停下并重新评估，而不是继续说服自己。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>每周一封，把为爱做零的文送到你的邮箱</h2>
+          <p>内容包含新写的长文、读者问答与安全清单更新。不追求频率，只保证每一封都值得读完。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="cta-feedback" id="subFeedback" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>为爱做零的文</h4>
+        <p style="font-size:.92rem;margin:0 0 .6rem">一个面向零号人群的亲密关系手册与故事社区，讨论心理建设、健康安全、伴侣沟通与日常恢复。</p>
+        <p style="font-size:.88rem;margin:0">本站内容用于信息分享与同伴交流，不替代专业医疗与心理建议。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#manual">零号手册</a>
+        <a href="#health">健康安全</a>
+        <a href="#stories">真实故事</a>
+        <a href="#library">读物清单</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#join">订阅邮件</a>
+        <a href="javascript:void(0)" id="copyLink">复制本页链接</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 为爱做零的文 · 持续更新</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var onf = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', onf ? 'true' : 'false');
+      fav.textContent = onf ? '★ 已收藏' : '☆ 收藏';
+      showToast(onf ? '已加入收藏' : '已移除收藏');
+    }
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var tagRow = document.getElementById('tagRow');
+  var cardGrid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(cardGrid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var kws = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + kws).toLowerCase();
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchTip.textContent = (q || activeTag !== '全部')
+      ? ('筛选结果：' + visible + ' 条' + (activeTag !== '全部' ? ' · 标签「' + activeTag + '」' : ''))
+      : ('共 ' + cards.length + ' 条');
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  tagRow.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    activeTag = chip.getAttribute('data-tag');
+    tagRow.querySelectorAll('.chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  applyFilter();
+
+  /* ---------- 故事展开折叠 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-story]');
+    if(!btn) return;
+    var story = btn.closest('.story');
+    var open = story.classList.toggle('open');
+    btn.textContent = open ? '收起全文' : '展开全文';
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subFeedback = document.getElementById('subFeedback');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subFeedback.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subFeedback.textContent = '订阅成功，下一封「为爱做零的文」会送到 ' + v;
+    subEmail.value = '';
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
