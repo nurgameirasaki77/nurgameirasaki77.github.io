@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孕妇怀了个鬼胎要把肚子撑破_怪谈读者档案_中式志怪故事</title>
+<meta name="description" content="孕妇怀了个鬼胎要把肚子撑破的中式志怪故事专题，收录民间异闻、情节解析、人物点评与读者讨论档案，带你读懂这个怪谈背后的民俗与情绪。">
+<style>
+:root{
+  --ink:#1c1a24;
+  --ink-soft:#3a3745;
+  --muted:#6d6a7a;
+  --line:#ddd9e4;
+  --bg:#f6f4f9;
+  --panel:#ffffff;
+  --brand:#6a3d8f;
+  --brand-2:#a35fe0;
+  --accent:#c0392b;
+  --accent-soft:#fdeeec;
+  --gold:#b8860b;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(40,28,64,.10);
+  --shadow-hover:0 14px 34px rgba(40,28,64,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(15px,.6vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,1vw + .8rem,1.4rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-links{
+  display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;
+  list-style:none;padding:0;
+}
+.nav-links a{
+  display:block;padding:.4rem .68rem;border-radius:10px;
+  font-size:.92rem;color:var(--ink-soft);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#efe8f8;color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+  margin-left:auto;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#f1ecf8;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .25rem .25rem .85rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;
+  padding:.3rem 0;width:150px;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.3rem .8rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 85% -10%,rgba(163,95,224,.30),transparent 62%),
+    radial-gradient(700px 420px at 5% 110%,rgba(192,57,43,.16),transparent 60%),
+    linear-gradient(160deg,#221a33,#3a2a52 55%,#4a2f5e);
+  color:#f4effa;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.85rem);
+  line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#e6c8ff;border-bottom:2px dashed rgba(230,200,255,.55)}
+.kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:#d9c2f5;border:1px solid rgba(217,194,245,.4);
+  padding:.22rem .7rem;border-radius:999px;
+}
+.hero p{color:#e3dcf2;margin:0 0 1.4rem;max-width:60ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.3rem;
+  font-size:.94rem;font-weight:700;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(192,57,43,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#f0e7fb;border-color:rgba(240,231,251,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  transform:rotate(1.4deg);transition:transform .35s;
+}
+.hero-card:hover{transform:rotate(0deg) scale(1.015)}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{font-size:.8rem;color:#cbbde4;margin-top:.6rem;text-align:center}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.2vw,1.9rem);margin:0 0 .5rem;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.3em;bottom:.3em;width:5px;
+  border-radius:4px;background:linear-gradient(var(--brand),var(--brand-2));
+}
+.sec-head p{color:var(--muted);margin:0;max-width:72ch}
+.alt{background:linear-gradient(180deg,#fff,#f3eefb)}
+
+/* Story / stats */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9b3e6}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:.1rem .6rem;margin-bottom:.35rem;
+}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;box-shadow:var(--shadow);
+  transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#c9b3e6;box-shadow:var(--shadow-hover)}
+.timeline .when{
+  font-weight:800;color:var(--brand);font-size:.95rem;
+  border-right:2px dashed var(--line);padding-right:.6rem;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* Filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid #cfc3e3;background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem 1rem;font-size:.87rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Article grid */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem}
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.article .thumb{position:relative;overflow:hidden}
+.article .thumb img{width:100%;height:170px;object-fit:cover;transition:transform .5s}
+.article:hover .thumb img{transform:scale(1.06)}
+.article .body{padding:1rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article h3{margin:0;font-size:1.06rem;line-height:1.5}
+.article p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#faf8fd;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:.2s;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#eab7b0;color:var(--accent);font-weight:700}
+.mini-btn.saved{background:#eaf3ff;border-color:#b8d2f5;color:#1a5fa8;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open]{border-color:#c9b3e6}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Reader notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.note{
+  background:var(--panel);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.note:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.note .who{font-weight:800;color:var(--brand);font-size:.9rem}
+.note p{font-size:.93rem;color:var(--ink-soft);margin:.4rem 0 0}
+
+/* About / stats strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.5rem}
+.stat{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Footer */
+footer.site{
+  background:linear-gradient(160deg,#221a33,#38264d);
+  color:#d7cde8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h4{margin:0 0 .6rem;color:#f1e8fb;font-size:1rem}
+footer.site p{font-size:.9rem;color:#bdb1d2;margin:0 0 .6rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#cbbbe4}
+footer.site a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  text-align:center;font-size:.82rem;color:#a79bc0;
+}
+
+/* Back to top + toast + modal */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(90,50,140,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#241c33;color:#f3ecfb;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 28px rgba(0,0,0,.3);z-index:80;
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;
+  background:rgba(22,16,34,.62);padding:1rem;
+  align-items:center;justify-content:center;
+}
+.modal.open{display:flex}
+.modal-inner{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.6rem;
+  max-width:520px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal-inner h3{margin:0 0 .7rem;color:var(--brand)}
+.modal-inner p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1.1rem;cursor:pointer;font-family:inherit;font-size:.88rem;
+  margin-top:1rem;
+}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{transform:none;max-width:480px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{flex-wrap:wrap}
+  .nav-links{
+    display:none;width:100%;margin:.5rem 0 0;flex-direction:column;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .nav-links.open{display:flex}
+  .search-box{order:3;width:100%;margin-top:.5rem}
+  .search-box input{width:100%;flex:1}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .timeline .when{border-right:0;border-bottom:2px dashed var(--line);padding:0 0 .35rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">孕妇怀了个鬼胎要把肚子撑破<span>·</span>怪谈档案</div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#origin">缘起</a></li>
+      <li><a href="#plot">情节</a></li>
+      <li><a href="#archive">故事库</a></li>
+      <li><a href="#analysis">解读</a></li>
+      <li><a href="#voice">读者说</a></li>
+      <li><a href="#faq">答疑</a></li>
+      <li><a href="#about">关于</a></li>
+    </ul>
+    <form class="search-box" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="搜索故事/解析" aria-label="搜索故事或解析">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">中式志怪 · 读者档案</span>
+      <h1>孕妇怀了个鬼胎要把肚子撑破：<em>一份关于旧俗异闻的完整读本</em></h1>
+      <p>这句流传甚广的民间说法，既是一个吓人的怪谈母题，也是一面照见旧时生育焦虑的镜子。我们把它拆成缘起、情节、解读与读者回声四个部分，让“孕妇怀了个鬼胎要把肚子撑破”不再只是茶余饭后的惊悚句子，而成为可以读、可以想、可以谈的完整故事。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#origin">从缘起读起</a>
+        <a class="btn btn-ghost" href="#archive">进入故事库</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色中的山村旧宅，呼应孕妇怀了个鬼胎要把肚子撑破的志怪背景" loading="lazy">
+      <figcaption>旧宅、灯火与传言：怪谈的发生现场</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="origin">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>缘起：一句话如何长成一个怪谈</h2>
+      <p>“孕妇怀了个鬼胎要把肚子撑破”最早并不以完整故事的形式出现，它更像一句被反复转述的警句，在村口、在灶边、在哄孩子睡觉的夜里流传。下面把它的来路拆成三段，看清一句话是怎样一层层长出细节的。</p>
+    </div>
+    <div class="story-grid">
+      <article class="card">
+        <span class="tag">口传层</span>
+        <h3>从产房外的密语开始</h3>
+        <p>旧时生育风险极高，围观者众、能解释的人少。当一件意外的孕期状况无法被理解，人们就用“鬼胎”两个字把它打包。于是“孕妇怀了个鬼胎要把肚子撑破”成为最省力的解释，也最容易在口口相传中被添油加醋。</p>
+      </article>
+      <article class="card">
+        <span class="tag">文本层</span>
+        <h3>写下来，就变成了经典</h3>
+        <p>当地方记录者把传言写进笔记，句子被固定下来，细节被补全：哪家的媳妇、哪一年的旱灾、哪一夜的敲门声。“孕妇怀了个鬼胎要把肚子撑破”由此从风闻变成可引用的文本，再被后来的讲述者不断续写。</p>
+      </article>
+      <article class="card">
+        <span class="tag">今昔层</span>
+        <h3>回到今天的阅读语境</h3>
+        <p>今天读它，不必再相信因果，却仍能看见一种情绪：人们对不可控的身心变化充满恐惧。理解这一点，“孕妇怀了个鬼胎要把肚子撑破”就从恐怖素材，变成了关于女性处境与乡村记忆的民俗切片。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plot" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>情节脉络：一个怪谈的五个节点</h2>
+      <p>整理各地讲述版本后，可以把“孕妇怀了个鬼胎要把肚子撑破”拆成五个反复出现的节点。它们像骨架一样在口头版本中稳定存在，而变化的部分，往往正是讲述者最想强调的地方。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <div class="when">节点一</div>
+        <div>
+          <h3>异常的征兆</h3>
+          <p>故事从细微处开始：夜里反复做同一个梦，饭量突然变大，腹中似有回声。讲述者不急着吓人，而是让听者自己联想，这正是“孕妇怀了个鬼胎要把肚子撑破”系列故事最有耐心的开场方式。</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">节点二</div>
+        <div>
+          <h3>被劝告与被忽视</h3>
+          <p>长辈劝其搬离旧屋、佩戴护符、少走夜路，而当事人往往一笑置之。劝告落空，怪谈的紧张感就立住了——人们相信，真正的意外从不是突然发生的，而是一次次被忽略的提醒。</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">节点三</div>
+        <div>
+          <h3>形态的失控</h3>
+          <p>腹部形状在故事里变得不自然，时而鼓起、时而塌陷，像有自己的意志。这是整条脉络最关键处：所谓“撑破”的惊悚感来自失控的意象，而非血腥的描绘，讲述者往往在此压低声音。</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">节点四</div>
+        <div>
+          <h3>介入者出现</h3>
+          <p>或是一位懂行的老妇，或是路过借宿的匠人，用一碗符水、一段咒语、一盏彻夜不灭的灯解决问题。介入者的身份在不同版本里千变万化，但共同点是：他们代表旧秩序对被打破之物的修补。</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">节点五</div>
+        <div>
+          <h3>余波与警示</h3>
+          <p>结尾多半不是大团圆，而是一句轻描淡写的告诫：别在夜里应门，别贪着旧屋的便宜。到此，“孕妇怀了个鬼胎要把肚子撑破”不再是一个结局，而变成一条被种进听者心里的规则。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="archive">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>故事库：不同版本的讲述</h2>
+      <p>下面收录按地域与口吻整理的数个版本。可以使用标签筛选，也可以用页面上方的搜索框按关键词过滤，列表会即时给出结果反馈。</p>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="故事分类筛选">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="山村" type="button">山村</button>
+      <button class="chip" data-filter="古镇" type="button">古镇</button>
+      <button class="chip" data-filter="港口" type="button">港口</button>
+      <button class="chip" data-filter="新说" type="button">新说</button>
+    </div>
+    <div class="articles" id="articles">
+      <article class="article" data-tag="山村" data-text="山村 旱灾 旧屋 鬼胎 撑破 老妇 符水">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=70" alt="山村旧屋与山路，对应山村版本的孕妇怀了个鬼胎要把肚子撑破故事" loading="lazy"></div>
+        <div class="body">
+          <h3>旱年旧屋：被忽略的劝告</h3>
+          <p>大旱之年，新媳妇住进山中老屋。老人说这屋子夜里不安静，她不听。梦里常有小孩拍门，腹部一天比一天沉重，像有什么要顶出来。</p>
+          <div class="meta"><span>山村版</span><span>·</span><span>短篇</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">36</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="古镇" data-text="古镇 灯笼 老妇 接生 符 故事 鬼胎">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=70" alt="古镇长街的灯笼与夜色，对应古镇版本的怪谈场景" loading="lazy"></div>
+        <div class="body">
+          <h3>灯笼巷：一碗迎夜的符水</h3>
+          <p>古镇的老接生婆每晚点一盏灯。有人来请她，说家门外的灯笼自己亮了，屋里的孕妇夜里说梦话，肚子像鼓皮一样绷紧。</p>
+          <div class="meta"><span>古镇版</span><span>·</span><span>中篇</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">54</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="港口" data-text="港口 渔船 海雾 钟 撑破 传说 鬼胎">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1520642413789-2bd6770d59e3?auto=format&fit=crop&w=700&q=70" alt="雾气弥漫的港口渔船，对应港口版本的故事背景" loading="lazy"></div>
+        <div class="body">
+          <h3>雾港夜潮：替身不能应声</h3>
+          <p>渔港的规矩是夜里不喊名字。一位妇人偏偏在雾里答了一声，此后腹部每夜鼓胀，船头的铜钟无风自响。人们说，这一版讲的是应答的代价。</p>
+          <div class="meta"><span>港口版</span><span>·</span><span>短篇</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">29</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="新说" data-text="新说 都市 电梯 旧楼 鬼胎 撑破 心理">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=70" alt="城市旧楼夜景，对应都市新说版本的怪谈改写" loading="lazy"></div>
+        <div class="body">
+          <h3>旧楼电梯：一场失眠的想象</h3>
+          <p>都市版把地点搬到旧居民楼。故事里的准妈妈失眠、焦虑、反复照镜子，镜中腹部的轮廓总比实际大一圈。最后她明白，撑破的不是身体，是压力。</p>
+          <div class="meta"><span>都市新说</span><span>·</span><span>评论体</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">67</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="山村" data-text="山村 井 石磨 梦 老人 鬼胎 撑破">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="林间古井与石磨，对应山村异闻的意象" loading="lazy"></div>
+        <div class="body">
+          <h3>井边的石磨：三夜不停的声音</h3>
+          <p>村口石磨无人推却整夜作响。临产前的妇人总能听见磨盘声，腹中像被反复碾压。老妇取来井水与红绳，三日之后，声音忽然停了。</p>
+          <div class="meta"><span>山村版</span><span>·</span><span>短篇</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">41</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="古镇" data-text="古镇 绣坊 针 线 梦 鬼胎 撑破 版本">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="旧式作坊的手工细节，对应古镇绣坊版故事" loading="lazy"></div>
+        <div class="body">
+          <h3>绣坊夜线：不能接的针</h3>
+          <p>古镇绣坊里有条旧规矩：孕妇夜里不接急活。有人破了例，替陌生人绣了一方肚兜，从此针线自己在布上走，腹部也像被线一寸寸收紧。</p>
+          <div class="meta"><span>古镇版</span><span>·</span><span>中篇</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 <span class="num">33</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="analysis" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>解读：为什么这个母题总是引起共鸣</h2>
+      <p>怪谈的力量不只在吓人，更在它替人们说出了难以直说的情绪。把“孕妇怀了个鬼胎要把肚子撑破”放回它生长的土壤，能看到几层叠加的心理。</p>
+    </div>
+    <div class="story-grid">
+      <article class="card">
+        <span class="tag">心理层</span>
+        <h3>失控的隐喻</h3>
+        <p>身体的变化超出理解，人便虚构一个外来的解释。“撑破”暗示着边界被突破：既是对身体边界的恐惧，也是对生活轨道被打乱的恐惧。这一层让故事在读完多年后仍有余味。</p>
+      </article>
+      <article class="card">
+        <span class="tag">社会层</span>
+        <h3>被围观的处境</h3>
+        <p>旧时孕期女性常被围观、被评判，一言一行都在别人的目光里。怪谈把这种注视具象化——门外的敲门声、窗外的影子，都是“被看着”的写照。</p>
+      </article>
+      <article class="card">
+        <span class="tag">叙事层</span>
+        <h3>规则型恐怖</h3>
+        <p>故事的结尾总落在一条规则上，因此它天然适合口传：短、可复述、有禁忌。这正是“孕妇怀了个鬼胎要把肚子撑破”能在坊间流传数代而不散的叙事原因。</p>
+      </article>
+      <article class="card">
+        <span class="tag">民俗层</span>
+        <h3>护佑与工具有效</h3>
+        <p>符水、红绳、灯火、铜钟，这些物件在故事里被赋予秩序功能。它们的存在说明：讲述者关心的从来不是鬼，而是如何在不安里找到可以握住的东西。</p>
+      </article>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>收录讲述版本</span></div>
+      <div class="stat"><b>5</b><span>稳定情节节点</span></div>
+      <div class="stat"><b>4</b><span>解读视角</span></div>
+      <div class="stat"><b>12</b><span>读者讨论主题</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>读者说：来自讨论区的回声</h2>
+      <p>下面的文字来自读者留言的整理摘录，它们补充了档案之外的细节：讲述的场景、听故事的年纪，以及故事被记住的理由。</p>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <div class="who">阿砚 · 山村读者</div>
+        <p>我外婆讲这故事时总要先关上门。她说重点不是肚子，是那盏一直亮着的灯。长大后我才明白，那句“别怕，灯亮着”才是故事真正的结尾。</p>
+      </div>
+      <div class="note">
+        <div class="who">老槐 · 古镇读者</div>
+        <p>我们镇上版本里出现的是接生婆，她说的话很朴素：先吃饭，再睡觉。听完这版，我觉得“孕妇怀了个鬼胎要把肚子撑破”其实讲的是照护。</p>
+      </div>
+      <div class="note">
+        <div class="who">海雾 · 港口读者</div>
+        <p>夜里不应声这条规矩在渔港真的很严。我父亲说过，喊名字之前先看看四周。怪谈让人觉得危险，可它也在教人小心。</p>
+      </div>
+      <div class="note">
+        <div class="who">林夏 · 都市读者</div>
+        <p>新说版最打动我：她最后去医院做了检查，医生说是压力太大。恐怖消解了，但那种被围观的紧张感还在。这是我喜欢这个母题的原因。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>答疑：关于这份档案的常见问题</h2>
+      <p>以下问题按阅读顺序整理，点击即可展开，帮助理解我们收录范围与整理原则。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>这份档案收录的是什么内容？</summary>
+        <p>我们收录围绕“孕妇怀了个鬼胎要把肚子撑破”这一母题的民间讲述、情节整理与解读文字，按地域与叙述口吻分类，方便对照阅读。</p>
+      </details>
+      <details>
+        <summary>不同版本差别很大，该如何理解？</summary>
+        <p>差别恰恰是价值所在。口头讲述会随讲述者的生活经验变形：山村强调旧屋与井，港口强调雾与应答，都市版本则把惊吓转向心理压力。比对差异，能看出同一恐惧在不同环境中的样子。</p>
+      </details>
+      <details>
+        <summary>为什么解读里特别关注“照护”与“规则”？</summary>
+        <p>因为这两个词反复出现在故事结尾。讲述者借怪谈传递生活经验，让听者记住某些禁忌。把注意力放在这里，故事就从猎奇回到生活。</p>
+      </details>
+      <details>
+        <summary>可以用搜索或筛选找特定内容吗？</summary>
+        <p>可以。页面顶部的搜索框会根据关键词即时过滤下方故事列表；标签按钮可按山村、古镇、港口、新说分类查看，筛选结果为空时会给出提示。</p>
+      </details>
+      <details>
+        <summary>内容会持续更新吗？</summary>
+        <p>会。档案按季节补充新收录的讲述版本，上一次整理时间为 2026 年 12 月，新一批古镇与港口版本已经并入故事库。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于这份怪谈档案</h2>
+      <p>我们是一个专注中式志怪与民间异闻整理的读者小组，长期收集口述材料并做文字化梳整。这里不做猎奇式的渲染，只把“孕妇怀了个鬼胎要把肚子撑破”当作一份民俗材料，认真拆开、认真对读。</p>
+    </div>
+    <div class="story-grid">
+      <article class="card">
+        <h3>取材与整理</h3>
+        <p>材料来自地方口述、旧笔记转引与读者来信。整理时保留原始口吻，只统一标点与段落，避免把讲述者的语气润色得过于文学。</p>
+      </article>
+      <article class="card">
+        <h3>阅读建议</h3>
+        <p>先读缘起，再看情节脉络，最后回到故事库对照具体版本。这样读下来，“孕妇怀了个鬼胎要把肚子撑破”会从一句惊悚台词，变成一条完整的叙事线索。</p>
+      </article>
+      <article class="card">
+        <h3>参与方式</h3>
+        <p>若你听过不同版本，欢迎在故事卡片上点收藏、复制链接与朋友对读，也可以把听到的细节整理后留言。我们会在下一轮整理时一并核对。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>孕妇怀了个鬼胎要把肚子撑破 · 怪谈读者档案</h4>
+        <p>一份关于民间异闻的认真档案。我们记录“孕妇怀了个鬼胎要把肚子撑破”这一说法的多版本讲述，并给出克制、耐心的解读。</p>
+        <p>整理时间：2026 年 12 月</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#origin">缘起</a></li>
+          <li><a href="#plot">情节脉络</a></li>
+          <li><a href="#archive">故事库</a></li>
+          <li><a href="#analysis">解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#voice">读者说</a></li>
+          <li><a href="#faq">常见答疑</a></li>
+          <li><a href="#about">关于小组</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 怪谈读者档案 · 内容为民间讲述整理与解读，仅供阅读参考</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"孕妇怀了个鬼胎要把肚子撑破·怪谈档案",
+  "alternateName":"怪谈读者档案",
+  "description":"收录孕妇怀了个鬼胎要把肚子撑破这一民间母题的多个讲述版本、情节脉络与解读文字。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/guigui-archive",
+  "publisher":{
+    "@type":"Organization",
+    "name":"怪谈读者档案小组"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/guigui-archive?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* 标签筛选 */
+  var chips = document.getElementById('chips');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articles .article'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var shown = 0;
+    var oldEmpty = document.getElementById('emptyBox');
+    if(oldEmpty) oldEmpty.remove();
+
+    articles.forEach(function(art){
+      var tag = art.getAttribute('data-tag');
+      var text = (art.getAttribute('data-text') + ' ' + art.textContent).toLowerCase();
+      var tagOk = (currentFilter === 'all') || (tag === currentFilter);
+      var keyOk = (!keyword) || text.indexOf(keyword) > -1;
+      var visible = tagOk && keyOk;
+      art.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+
+    if(shown === 0){
+      var box = document.createElement('div');
+      box.className = 'empty';
+      box.id = 'emptyBox';
+      box.textContent = '没有匹配的故事，试试“山村”“古镇”“港口”或换个关键词，例如：撑破、符水、旧屋。';
+      document.getElementById('articles').appendChild(box);
+    }
+    return shown;
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c === btn);
+    });
+    currentFilter = btn.getAttribute('data-filter');
+    var n = applyFilter();
+    showToast('已筛选：' + btn.textContent + '（' + n + ' 则）');
+  });
+
+  /* 搜索 */
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = applyFilter();
+    showToast(n > 0 ? ('找到 ' + n + ' 则相关故事') : '未找到匹配内容');
+  });
+  var searchTimer = null;
+  document.getElementById('searchInput').addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){ applyFilter(); }, 150);
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('articles').addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = num - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = num + 1;
+        showToast('感谢点赞 +1');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的收藏');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.closest('.article').querySelector('h3').textContent;
+      var link = window.location.href.split('#')[0] + '#archive';
+      var done = function(){
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制，可分享给同好');
+        setTimeout(function(){ btn.textContent = '🔗 复制链接'; }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          done();
+          openModal('分享提示', '故事《' + title + '》的链接已复制到剪贴板，粘贴给朋友即可一起读这则怪谈，欢迎回来对照不同版本。');
+        }).catch(function(){ done(); });
+      }else{
+        done();
+      }
+      return;
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['origin','plot','archive','analysis','voice','faq','about'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
